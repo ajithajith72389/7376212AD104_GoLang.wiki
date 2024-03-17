@@ -9,4 +9,5 @@ Welcome to the 7376212AD104_GoLang wiki!
 7) We created a simple HTTP server using Go
 ![image](https://github.com/ajithajith72389/7376212AD104_GoLang/assets/158589674/c28fd9bd-8d4e-4250-9088-2e264a96f6df)
 ![image](https://github.com/ajithajith72389/7376212AD104_GoLang/assets/158589674/eb1def47-c7be-48c0-921c-40025bc9f0fa)
+![image](https://github.com/ajithajith72389/7376212AD104_GoLang/assets/158589674/67a2a770-d277-44be-8f0a-cb1ad8bb835f)
 8) 
