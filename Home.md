@@ -4,4 +4,5 @@ Welcome to the 7376212AD104_GoLang wiki!
 2) Installed VS Code
 3) Installed Go 
 4) Installed Postman
-5) 
+5) Installed Go extension in VS Code
+6) 
