@@ -12,3 +12,5 @@ Welcome to the 7376212AD104_GoLang wiki!
 ![image](https://github.com/ajithajith72389/7376212AD104_GoLang/assets/158589674/67a2a770-d277-44be-8f0a-cb1ad8bb835f)
 8) Dockerfile
 ![image](https://github.com/ajithajith72389/7376212AD104_GoLang/assets/158589674/822a25e3-e6db-4f34-bab9-2c63f7cbf6eb)
+9) Docker Image
+![image](https://github.com/ajithajith72389/7376212AD104_GoLang/assets/158589674/7e73a454-67a1-4de1-9aec-4208c6a76de4)
